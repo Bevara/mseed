@@ -1,0 +1,35 @@
+{
+    "name": "mseed",
+    "version": "1.0.0",
+    "description": "miniSEED viewer",
+    "filters": [
+        "mseeddec"
+    ],
+    "help": "This filter draws the records of seismometers (miniSEED 2 and 3) as one picture: the curve of each channel, one above the other, on the same time.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/mseed",
+    "projects": [
+        "gpac"
+    ],
+    "filter_source": {
+        "mseeddec": "dec_mseed.c"
+    },
+    "extension": {
+        "mseed": "img",
+        "miniseed": "img",
+        "mseed2": "img",
+        "mseed3": "img",
+        "ms3": "img"
+    },
+    "using": ["mm_solver_minimal_1.0.1", "mm_solver_minimal_1.0.8", "mm_solver_minimal_1.0.9", "mm_solver_1.0.1", "mm_solver_1.0.2", "mm_solver_1.0.3", "mm_solver_1.0.4", "mm_solver_1.0.5", "mm_solver_1.0.6", "mm_solver_1.0.7", "mm_solver_1.0.8", "mm_solver_1.0.9", "mm_solver_1.0.10", "mm_solver_1.0.11", "mm_solver_1.0.14", "mm_solver_1.0.15", "mm_solver_1.0.17", "mm_solver_1.0.18", "mm_solver_1.0.19"],
+    "Format": [
+        "miniSEED"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "Published format (FDSN), free to implement",
+        "checked": "2026-12-28"
+    }
+}
